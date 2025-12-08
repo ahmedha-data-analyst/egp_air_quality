@@ -349,7 +349,7 @@ with col2:
         <div class="insight-box">
             <h4>Where Are The Sensors?</h4>
             <ul>
-                <li><strong style="color: #d62728;">AQ100</strong> — Next to the bus stop by Wonford House Hospital.</li>
+                <li><strong style="color: #d62728;">AQ100</strong> —  Wonford House Hospital bus stop by the RD&E.</li>
                 <li><strong style="color: #2ca02c;">AQ71</strong> — Heavitree park. Our "clean air" baseline.</li>
                 <li><strong style="color: #1f77b4;">AQ57</strong> — Busy street in East Wonford. Highest pollution readings.</li>
             </ul>
